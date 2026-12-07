@@ -50,7 +50,7 @@ export const about = {
 
 export const education = [
   { degree: 'Master of Business Administration (MBA)', school: 'Lovely Professional University', period: 'August 2026 – Present', result: 'Focus: HR & Marketing' },
-  { degree: 'Bachelor of Science, Forensic Science', school: 'Lovely Professional University', period: 'August 2023 – July 2026', result: 'CGPA: 7.75' },
+  { degree: 'Bachelor of Science, Forensic Science', school: 'Lovely Professional University', period: 'August 2023 – July 2026', result: 'CGPA: 7.93' },
   { degree: 'Intermediate', school: 'Government Girls Senior Secondary School, Hamirpur, Himachal Pradesh', period: 'April 2020 – March 2021', result: 'Percentage: 80%' },
   { degree: 'Matriculation', school: 'Gurukul Public School, Hamirpur, Himachal Pradesh', period: 'April 2018 – March 2019', result: 'Percentage: 90.4%' },
 ]
