@@ -14,6 +14,7 @@ import Projects from './components/Projects'
 import ScrollToTop from './components/ScrollToTop'
 import Skills from './components/Skills'
 import ScrollProgress from './components/ScrollProgress'
+import FloatingSocials from './components/FloatingSocials'
 
 export default function App() {
   const [ready, setReady] = useState(false)
@@ -38,6 +39,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <FloatingSocials />
       <ScrollToTop />
     </MotionConfig>
   )
