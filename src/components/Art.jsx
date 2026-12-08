@@ -1,8 +1,8 @@
 // Small abstract line illustrations. Decorative only.
-const B = '#642D42'
-const R = '#C98291'
-const G = '#C5A46D'
-const C = '#FFF9F5'
+const B = 'rgb(var(--burgundy))'
+const R = 'rgb(var(--rose))'
+const G = 'rgb(var(--gold))'
+const C = 'rgb(var(--cream))'
 
 const art = {
   community: (

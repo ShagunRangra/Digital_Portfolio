@@ -21,7 +21,7 @@ export default function Certifications() {
               type="button"
               aria-pressed={filter === f}
               onClick={() => setFilter(f)}
-              className={`rounded-full border px-5 py-2.5 text-sm font-semibold transition ${filter === f ? 'border-burgundy bg-burgundy text-cream' : 'border-burgundy/25 bg-cream text-burgundy hover:border-burgundy'}`}
+              className={`rounded-full border px-5 py-2.5 text-sm font-semibold transition ${filter === f ? 'border-wine bg-wine text-paper' : 'border-burgundy/25 bg-cream text-burgundy hover:border-burgundy'}`}
             >
               {f}
             </button>

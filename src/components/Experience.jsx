@@ -4,15 +4,15 @@ import Timeline from './Timeline'
 
 export default function Experience() {
   return (
-    <section id="experience" className="section bg-burgundy text-cream">
+    <section id="experience" className="section bg-wine text-paper">
       <div className="wrap">
-        <h2 className="h2 !text-cream">Professional Experience</h2>
+        <h2 className="h2 !text-paper">Professional Experience</h2>
 
-        <Timeline className="mt-12" track="bg-cream/20">
+        <Timeline className="mt-12" track="bg-paper/20">
           <ol className="space-y-8">
             {experience.map((x) => (
               <li key={x.org} className="relative pl-8 sm:pl-12">
-                <span aria-hidden="true" className="absolute left-0 top-9 h-[15px] w-[15px] rounded-full border-2 border-gold bg-burgundy" />
+                <span aria-hidden="true" className="absolute left-0 top-9 h-[15px] w-[15px] rounded-full border-2 border-gold bg-wine" />
                 <Reveal>
                   <article className="grid overflow-hidden rounded-3xl bg-cream text-charcoal lg:grid-cols-[1.6fr_.7fr]">
                     <div className="p-6 sm:p-9">

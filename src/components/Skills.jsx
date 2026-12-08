@@ -25,7 +25,7 @@ export default function Skills() {
               <Reveal key={cat.title} delay={(i % 2) * 0.08} className={spans[i]}>
                 <article className="group h-full rounded-3xl border border-burgundy/10 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:shadow-soft sm:p-8">
                   <div className="flex items-center gap-4">
-                    <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-blush text-burgundy transition group-hover:bg-burgundy group-hover:text-cream">
+                    <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-blush text-burgundy transition group-hover:bg-wine group-hover:text-paper">
                       <Icon size={20} aria-hidden="true" />
                     </span>
                     <h3 className="text-xl text-charcoal sm:text-2xl">{cat.title}</h3>

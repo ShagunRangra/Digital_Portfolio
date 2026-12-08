@@ -7,6 +7,15 @@
     <meta name="description" content="Portfolio of Shagun Rangra, an MBA student at Lovely Professional University building a career in Human Resources and Marketing." />
     <meta name="author" content="Shagun Rangra" />
     <meta name="theme-color" content="#642D42" />
+    <script>
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#1B0E15');
+        }
+      } catch (e) {}
+    </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Shagun Rangra | Portfolio" />

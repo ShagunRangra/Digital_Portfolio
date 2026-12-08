@@ -20,7 +20,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <Loader onDone={() => setReady(true)} />
-      <a href="#main" className="sr-only z-[60] rounded-full bg-burgundy px-5 py-3 text-cream focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
+      <a href="#main" className="sr-only z-[60] rounded-full bg-wine px-5 py-3 text-paper focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
         Skip to content
       </a>
       <Navbar />

@@ -3,7 +3,7 @@ import Reveal from './Reveal'
 
 const tones = [
   'bg-blush rounded-t-[10rem] rounded-b-3xl',
-  'bg-burgundy text-cream rounded-t-[10rem] rounded-b-3xl lg:-translate-y-6',
+  'bg-wine text-paper rounded-t-[10rem] rounded-b-3xl lg:-translate-y-6',
   'bg-beige rounded-t-[10rem] rounded-b-3xl',
 ]
 

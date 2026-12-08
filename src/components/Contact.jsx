@@ -107,7 +107,7 @@ export default function Contact() {
           className="field"
           {...props}
         />
-        {errors[name] && <p id={`e-${name}`} className="mt-1.5 text-sm text-red-700">{errors[name]}</p>}
+        {errors[name] && <p id={`e-${name}`} className="mt-1.5 text-sm text-red-700 dark:text-red-300">{errors[name]}</p>}
       </div>
     )
   }
@@ -129,7 +129,7 @@ export default function Contact() {
                   {...(external && { target: '_blank', rel: 'noreferrer' })}
                   className="group flex items-center gap-4 rounded-2xl bg-cream p-4 transition hover:translate-x-1 hover:shadow-soft"
                 >
-                  <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-burgundy text-cream"><Icon size={19} /></span>
+                  <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-wine text-paper"><Icon size={19} /></span>
                   <span className="min-w-0">
                     <span className="block text-sm text-charcoal/65">{label}</span>
                     <span className="block break-all font-semibold group-hover:text-burgundy">{value}</span>

@@ -13,14 +13,14 @@ export default function Loader({ onDone }) {
     <AnimatePresence onExitComplete={onDone}>
       {show && (
         <motion.div
-          className="fixed inset-0 z-[100] grid place-items-center bg-burgundy"
+          className="fixed inset-0 z-[100] grid place-items-center bg-wine"
           exit={{ opacity: 0 }}
           transition={{ duration: 0.45 }}
           role="status"
           aria-label="Loading portfolio"
         >
           <motion.div
-            className="grid h-24 w-24 place-items-center rounded-full border border-gold font-serif text-3xl text-cream"
+            className="grid h-24 w-24 place-items-center rounded-full border border-gold font-serif text-3xl text-paper"
             initial={{ opacity: 0, scale: 0.85 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5 }}

@@ -7,7 +7,7 @@ import Art from './Art'
 import Reveal from './Reveal'
 
 const images = { kudie }
-const tones = ['bg-[#F1EDE3]', 'bg-blush', 'bg-beige', 'bg-[#EBCFD5]', 'bg-[#F3EBDD]']
+const tones = ['bg-[#F1EDE3]', 'bg-blush', 'bg-beige', 'bg-[#EBCFD5] dark:bg-[#3A1C2A]', 'bg-[#F3EBDD] dark:bg-[#2F1823]']
 
 function ProjectCard({ project, index }) {
   const [open, setOpen] = useState(false)

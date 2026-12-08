@@ -55,7 +55,7 @@ export default function Hero({ ready }) {
                 target="_blank"
                 rel="noreferrer"
                 aria-label={`${label} (opens in a new tab)`}
-                className="grid h-11 w-11 place-items-center rounded-full border border-burgundy/20 bg-white text-burgundy transition hover:-translate-y-1 hover:bg-burgundy hover:text-cream"
+                className="grid h-11 w-11 place-items-center rounded-full border border-burgundy/20 bg-white text-burgundy transition hover:-translate-y-1 hover:bg-wine hover:text-paper"
               >
                 <Icon />
               </a>
@@ -73,8 +73,8 @@ export default function Hero({ ready }) {
           transition={{ duration: 0.9, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
         >
           <div aria-hidden="true" className="absolute -inset-3 translate-x-3 -translate-y-1 rounded-b-[2rem] rounded-t-[210px] border border-gold/70 sm:-inset-4 sm:translate-x-5" />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-b-[2rem] rounded-t-[210px] bg-gradient-to-b from-rose to-[#E4BAC3] shadow-soft">
-            <div aria-hidden="true" className="absolute left-1/2 top-[8%] aspect-square w-[78%] -translate-x-1/2 rounded-full border border-cream/40" />
+          <div className="relative aspect-[4/5] overflow-hidden rounded-b-[2rem] rounded-t-[210px] bg-gradient-to-b from-rose to-[#E4BAC3] shadow-soft dark:from-[#8A3F5C] dark:to-[#5A2338]">
+            <div aria-hidden="true" className="absolute left-1/2 top-[8%] aspect-square w-[78%] -translate-x-1/2 rounded-full border border-paper/40" />
             <img
               src={portrait}
               width="900"

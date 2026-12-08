@@ -22,7 +22,7 @@ export default function ScrollToTop() {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.8 }}
-          className="fixed bottom-5 right-5 z-40 grid h-12 w-12 place-items-center rounded-full border border-gold bg-burgundy text-cream shadow-soft hover:bg-charcoal"
+          className="fixed bottom-5 right-5 z-40 grid h-12 w-12 place-items-center rounded-full border border-gold bg-wine text-paper shadow-soft hover:bg-night"
         >
           <ArrowUp size={20} />
         </motion.button>

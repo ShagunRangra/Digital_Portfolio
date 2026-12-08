@@ -1,13 +1,15 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Menu, X } from 'lucide-react'
+import { Menu, Moon, Sun, X } from 'lucide-react'
 import { navLinks, profile } from '../data/content'
 import useActiveSection from '../hooks/useActiveSection'
+import useTheme from '../hooks/useTheme'
 
 const ids = navLinks.map(([id]) => id)
 
 export default function Navbar() {
   const active = useActiveSection(ids)
+  const [theme, toggleTheme] = useTheme()
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
 
@@ -52,6 +54,14 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
+        <button
+              type="button"
+              onClick={toggleTheme}
+              aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
+              className="grid h-11 w-11 place-items-center rounded-full text-burgundy transition hover:bg-blush"
+            >
+              {theme === 'dark' ? <Sun size={20} aria-hidden="true" /> : <Moon size={20} aria-hidden="true" />}
+            </button>
           <a href="#contact" onClick={() => setOpen(false)} className="btn-primary hidden !py-2.5 sm:inline-flex">
             Let's Connect
           </a>
