@@ -2,20 +2,26 @@ import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Minus, Plus } from 'lucide-react'
 import { projects } from '../data/content'
+import kudie from '../assets/kudie.jpg'
 import Art from './Art'
 import Reveal from './Reveal'
 
-const tones = ['bg-blush', 'bg-beige', 'bg-[#EBCFD5]', 'bg-[#F3EBDD]']
+const images = { kudie }
+const tones = ['bg-[#F1EDE3]', 'bg-blush', 'bg-beige', 'bg-[#EBCFD5]', 'bg-[#F3EBDD]']
 
 function ProjectCard({ project, index }) {
   const [open, setOpen] = useState(false)
   const id = `project-${index}`
 
   return (
-    <article className="group overflow-hidden rounded-[2rem] border border-burgundy/10 bg-cream transition-shadow duration-300 hover:shadow-soft">
-      <div className={`${tones[index]} flex justify-center py-4`}>
+    <article className={`group overflow-hidden rounded-[2rem] border border-burgundy/10 bg-cream transition-shadow duration-300 hover:shadow-soft ${project.featured ? 'md:grid md:grid-cols-2 md:items-center' : ''}`}>
+    <div className={`${tones[index]} flex justify-center py-4 ${project.featured ? 'md:h-full md:items-center' : ''}`}>
+      {project.image ? (
+        <img src={images[project.image]} width="700" height="700" loading="lazy" alt="Kudie logo: an embroidered jutti with flowers inside a gold floral ring" className="h-64 w-64 max-w-full object-contain sm:h-80 sm:w-80" />
+      ) : (
         <Art name={project.art} className="h-44 w-auto max-w-full transition-transform duration-500 group-hover:scale-110" />
-      </div>
+      )}
+    </div>
       <div className="p-6 sm:p-8">
         <p className="text-sm font-semibold text-burgundy">{project.period}</p>
         <h3 className="mt-2 text-2xl leading-snug">{project.title}</h3>
@@ -40,7 +46,7 @@ function ProjectCard({ project, index }) {
             </motion.ul>
           )}
         </AnimatePresence>
-
+        {project.points.length > 0 && (
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
@@ -51,6 +57,7 @@ function ProjectCard({ project, index }) {
           {open ? 'Show less' : 'View details'}
           {open ? <Minus size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />}
         </button>
+        )}
       </div>
     </article>
   )
@@ -63,7 +70,7 @@ export default function Projects() {
         <h2 className="h2">Projects & Initiatives</h2>
         <div className="mt-12 grid items-start gap-7 md:grid-cols-2">
           {projects.map((p, i) => (
-            <Reveal key={p.title} delay={(i % 2) * 0.1} className={i % 2 ? 'md:mt-14' : ''}>
+            <Reveal key={p.title} delay={(i % 2) * 0.1} className={p.featured ? 'md:col-span-2' : i % 2 === 0 ? 'md:mt-14' : ''}>
               <ProjectCard project={p} index={i} />
             </Reveal>
           ))}

@@ -7,7 +7,7 @@ export const profile = {
   phoneHref: 'tel:+918629016604',
   whatsapp: '918629016604',
   linkedin: 'https://www.linkedin.com/in/shagunrangraforensics/',
-  github: 'https://github.com/shagunrangra004-stack',
+  github: 'https://github.com/ShagunRangra',
   location: 'Punjab, India',
   university: 'Lovely Professional University (LPU)',
   resume: '/Shagun_Rangra_Resume.pdf',
@@ -97,6 +97,21 @@ export const experience = [
 ]
 
 export const projects = [
+  {
+    image: 'kudie',
+    featured: true,
+    title: 'Kudie: Handcrafted Juttis Venture',
+    meta: 'MBA project',
+    period: 'September 2026 – October 2026',
+    summary: 'Started a small business selling handcrafted juttis and generated revenue of ₹25,000+.',
+    points: [
+      'Marketed the juttis through social media, using Instagram and Facebook.',
+      'Promoted the Kudie brand online to reach potential customers.',
+      'Managed pricing, inventory and delivery.',
+      'Priced each pair of handcrafted juttis at ₹400.',
+      'Collected customer feedback to improve the product range.',
+    ],
+  },
   {
     art: 'community',
     title: 'Community Development Project: Coordination and Event Support',
