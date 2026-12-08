@@ -13,6 +13,7 @@ import Navbar from './components/Navbar'
 import Projects from './components/Projects'
 import ScrollToTop from './components/ScrollToTop'
 import Skills from './components/Skills'
+import ScrollProgress from './components/ScrollProgress'
 
 export default function App() {
   const [ready, setReady] = useState(false)
@@ -23,6 +24,7 @@ export default function App() {
       <a href="#main" className="sr-only z-[60] rounded-full bg-wine px-5 py-3 text-paper focus:not-sr-only focus:fixed focus:left-4 focus:top-4">
         Skip to content
       </a>
+      <ScrollProgress />
       <Navbar />
       <main id="main">
         <Hero ready={ready} />
